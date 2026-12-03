@@ -1,0 +1,140 @@
+.structure-info {
+  position: relative;
+  z-index: 2;
+
+  overflow: hidden;
+
+  background: var(--bg-secondary-trans);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(4px);
+
+  pointer-events: auto;
+}
+
+.viewer-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+}
+
+.viewer-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+
+.viewer-heading h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.viewer-heading p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+.status {
+  background: var(--teal-secondary);
+  color: var(--teal-primary);
+  border: 1px solid var(--teal-primary);
+  border-radius: 20px;
+  padding: 2px 10px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.structure-details {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--border);
+}
+
+.structure-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.structure-detail span {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.structure-detail strong {
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.structure-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: 100%;
+  padding: 5px;
+
+  color: var(--text-muted);
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--border);
+
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.structure-toggle:hover {
+  color: var(--text-primary);
+  text-shadow: var(--button-shadow);
+}
+
+.structure-chevron {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 12px;
+  transition: transform 180ms ease;
+}
+
+.structure-chevron.expanded {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 600px) {
+  .viewer-heading {
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .viewer-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .viewer-heading h2 {
+    font-size: 15px;
+  }
+
+  .viewer-heading p {
+    font-size: 12px;
+  }
+
+  .status {
+    font-size: 10px;
+  }
+
+  .structure-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    padding: 14px 16px;
+  }
+}

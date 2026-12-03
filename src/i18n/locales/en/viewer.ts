@@ -1,0 +1,51 @@
+import type { ViewerTranslations } from "../../types";
+
+const viewer: ViewerTranslations = {
+  loading: "Loading molecular structure...",
+  loadError: "Could not load the 2BIW file.",
+  initializationError: "Error initializing the viewer.",
+  unknown: "Unknown",
+  atomDescription: "Atom belonging to the structure.",
+  ironDescription: "Iron ion in the active site.",
+  ligandDescription: "Carotenoid-derived ligand.",
+  waterDescription: "Water molecule.",
+  aminoAcidDescription: "Amino acid belonging to a protein chain.",
+  chainDescription: "Residue belonging to a protein chain.",
+  closeInformation: "Close information",
+  atom: "Atom",
+  element: "Element",
+  residue: "Residue",
+  chain: "Chain",
+
+  aminoAcids: {
+    ALA: "Alanine",
+    ARG: "Arginine",
+    ASN: "Asparagine",
+    ASP: "Aspartic acid",
+    CYS: "Cysteine",
+    GLN: "Glutamine",
+    GLU: "Glutamic acid",
+    GLY: "Glycine",
+    HIS: "Histidine",
+    ILE: "Isoleucine",
+    LEU: "Leucine",
+    LYS: "Lysine",
+    MET: "Methionine",
+    PHE: "Phenylalanine",
+    PRO: "Proline",
+    SER: "Serine",
+    THR: "Threonine",
+    TRP: "Tryptophan",
+    TYR: "Tyrosine",
+    VAL: "Valine",
+  },
+
+  betaCarotene: "Beta-carotene",
+  betaCaroteneDescription: "Carotenoid pigment that acts as the reaction substrate.",
+  retinal: "Retinal",
+  retinalLeft: "Left retinal",
+  retinalRight: "Right retinal",
+  retinalDescription: "Product of the central cleavage of beta-carotene.",
+};
+
+export default viewer;

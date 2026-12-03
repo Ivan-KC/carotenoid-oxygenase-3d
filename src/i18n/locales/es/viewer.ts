@@ -1,0 +1,51 @@
+import type { ViewerTranslations } from "../../types";
+
+const viewer: ViewerTranslations = {
+  loading: "Cargando estructura molecular...",
+  loadError: "No se pudo cargar el archivo 2BIW.",
+  initializationError: "Error al inicializar el visor.",
+  unknown: "Desconocido",
+  atomDescription: "Átomo perteneciente a la estructura.",
+  ironDescription: "Ion de hierro del centro activo.",
+  ligandDescription: "Ligando derivado de carotenoide.",
+  waterDescription: "Molécula de agua.",
+  aminoAcidDescription: "Aminoácido perteneciente a una cadena proteica.",
+  chainDescription: "Residuo perteneciente a una cadena proteica.",
+  closeInformation: "Cerrar información",
+  atom: "Átomo",
+  element: "Elemento",
+  residue: "Residuo",
+  chain: "Cadena",
+
+  aminoAcids: {
+    ALA: "Alanina",
+    ARG: "Arginina",
+    ASN: "Asparagina",
+    ASP: "Ácido aspártico",
+    CYS: "Cisteína",
+    GLN: "Glutamina",
+    GLU: "Ácido glutámico",
+    GLY: "Glicina",
+    HIS: "Histidina",
+    ILE: "Isoleucina",
+    LEU: "Leucina",
+    LYS: "Lisina",
+    MET: "Metionina",
+    PHE: "Fenilalanina",
+    PRO: "Prolina",
+    SER: "Serina",
+    THR: "Treonina",
+    TRP: "Triptófano",
+    TYR: "Tirosina",
+    VAL: "Valina",
+  },
+
+  betaCarotene: "Beta-caroteno",
+  betaCaroteneDescription: "Pigmento carotenoide que actúa como sustrato de la reacción.",
+  retinal: "Retinal",
+  retinalLeft: "Retinal izquierdo",
+  retinalRight: "Retinal derecho",
+  retinalDescription: "Producto de la escisión central del beta-caroteno.",
+};
+
+export default viewer;

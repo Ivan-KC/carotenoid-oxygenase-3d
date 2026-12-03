@@ -1,0 +1,138 @@
+.app-header {
+  position: relative;
+  z-index: 30;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+
+  background: var(--bg-primary-trans);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+
+  pointer-events: auto;
+}
+
+.header-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-title h1 {
+  font-size: 25px;
+  font-weight: 650;
+  margin: 0;
+}
+
+.header-title p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-top: 7px;
+}
+
+.header-menu-container {
+  position: relative;
+  pointer-events: auto;
+}
+
+.menu-button {
+  width: 39px;
+  height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu-button:hover {
+  box-shadow: var(--button-shadow);
+}
+
+.menu-button span {
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--text-muted);
+}
+
+.menu-button:hover span {
+  background: var(--text-primary);
+}
+
+.menu-panel {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  width: 220px;
+  padding: 16px;
+
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+
+  z-index: 31;
+}
+
+.menu-panel h3 {
+  font-size: 14px;
+  margin-top: 12px;
+  color: var(--text-primary);
+}
+
+.menu-panel h3:first-child {
+  margin-top: 0px;
+}
+
+.menu-option {
+  display: block;
+  width: 100%;
+  padding: 9px 10px;
+  margin-top: 4px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13.33px;
+  text-decoration: none;
+  text-align: left;
+  line-height: normal;
+  color: var(--text-primary);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 7px;
+
+  cursor: pointer;
+}
+
+.menu-option:hover,
+.menu-option.active {
+  background: var(--bg-primary);
+  border-color: var(--border);
+}
+
+@media (max-width: 600px) {
+  .app-header {
+    padding: 10px 12px;
+  }
+
+  .header-title {
+    gap: 4px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-title h1 {
+    font-size: 19px;
+  }
+
+  .header-title p {
+    font-size: 11px;
+  }
+}

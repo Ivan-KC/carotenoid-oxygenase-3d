@@ -1,0 +1,29 @@
+.app-footer {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 14px 22px;
+
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  z-index: 5;
+
+  background: var(--bg-primary-trans);
+  border-top: 1px solid var(--border);
+
+  color: var(--text-muted);
+  font-size: 12px;
+
+  backdrop-filter: blur(8px);
+  pointer-events: auto;
+}
+
+@media (max-width: 600px) {
+  .app-footer {
+    gap: 10px;
+    font-size: 10px;
+    padding: 14px 12px;
+  }
+}
