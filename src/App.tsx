@@ -15,7 +15,7 @@ function App() {
   const [language, setLanguage] = useState<Language>("es");
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <main className="app">
         <div className="app-content">
           <Header
