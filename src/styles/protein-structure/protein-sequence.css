@@ -1,0 +1,145 @@
+.protein-sequence-panel {
+  width: min(520px, calc(100% - 2rem));
+  max-height: calc(100dvh - 22rem);
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  margin: auto;
+  margin-top: 18rem;
+  background: var(--bg-secondary-trans);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(4px);
+  pointer-events: auto;
+}
+
+.protein-sequence-panel h3 {
+  color: var(--text-primary);
+  font-size: 17px;
+  font-weight: 650;
+}
+
+.protein-sequence-panel > p {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.protein-sequence {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+}
+
+.protein-sequence-row {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+}
+
+.protein-sequence-row span {
+  color: var(--text-muted);
+  font-size: 10px;
+  text-align: right;
+}
+
+.protein-sequence-row code {
+  color: var(--text-primary);
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 1.5px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1024px) {
+  .protein-sequence-panel {
+    margin-top: 20.2rem;
+    max-height: calc(100dvh - 24rem);
+  }
+}
+
+@media (max-width: 770px) {
+  .protein-sequence-panel {
+    right: 16px;
+    left: 16px;
+    padding: 8px;
+    margin-top: 14.6rem;
+    max-height: calc(100dvh - 19rem);
+  }
+}
+
+@media (max-width: 660px) {
+  .protein-sequence-panel {
+    max-height: calc(100dvh - 18rem);
+    margin-top: 15rem;
+  }
+}
+
+@media (max-width: 555px) {
+  .protein-sequence-panel {
+    width: min(520px, calc(100% - 16px));
+    max-height: calc(100dvh - 19rem);
+    margin-top: 16rem;
+    padding: 4px;
+  }
+
+  .protein-sequence {
+    gap: 4px;
+  }
+
+  .protein-sequence-row {
+    gap: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .protein-sequence-row code {
+    letter-spacing: 1px;
+    padding: 4px;
+  }
+}
+
+@media (max-width:420px) {
+  .protein-sequence-row code {
+    font-size: 0.65rem;
+  }
+}
+
+@media (max-width:400px) {
+  .protein-sequence-row code {
+    font-size: 0.6rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .protein-sequence-row code {
+    font-size: 0.55rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .protein-sequence-panel {
+    margin-top: 16.25rem;
+    max-height: calc(100dvh - 18.75rem);
+  }
+}
+
+@media (max-width: 350px) {
+  .protein-sequence-row code {
+    font-size: 0.5rem;
+  }
+}
+
+@media (max-width: 330px) {
+  .protein-sequence-row code {
+    font-size: 0.45rem;
+  }
+}

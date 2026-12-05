@@ -9,6 +9,9 @@ import Footer from "../components/Footer";
 import type { Language } from "../i18n/types";
 import { getTranslations } from "../i18n";
 
+import "../styles/protein-structure/protein-stages.css";
+import "../styles/protein-structure/protein-structure.css";
+
 interface ProteinStructurePageProps {
   language: Language;
 }
@@ -53,7 +56,7 @@ function ProteinStructurePage({
   ];
 
   return (
-    <section className="protein-structure-page">
+    <>
       <div className="viewer-background">
         <ProteinStructureViewer
           stage={stage}
@@ -125,7 +128,7 @@ function ProteinStructurePage({
 
         <Footer language={language} />
       </div>
-    </section>
+    </>
   );
 }
 

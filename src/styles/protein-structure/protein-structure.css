@@ -1,0 +1,143 @@
+.protein-structure-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  pointer-events: none;
+}
+
+.protein-structure-panel {
+  width: min(470px, 100%);
+  margin-top: 24px;
+  margin-left: 16px;
+  overflow: hidden;
+  background: var(--bg-secondary-trans);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(4px);
+  pointer-events: auto;
+}
+
+.protein-structure-description {
+  padding: 20px;
+}
+
+.protein-structure-description h2 {
+  color: var(--text-primary);
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.protein-structure-description > p {
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.protein-structure-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.protein-structure-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--text-secondary, var(--text-muted));
+  font-size: 0.7rem;
+}
+
+.legend-color {
+  display: inline-block;
+
+  width: 10px;
+  height: 10px;
+
+  border-radius: 3px;
+}
+
+.legend-helix {
+  background: #6595DB;
+}
+
+.legend-sheet {
+  background: #55B88A;
+}
+
+.legend-loop {
+  background: #E6A34A;
+}
+
+.protein-structure-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+
+  margin-top: 18px;
+}
+
+.protein-structure-facts span {
+  padding: 0 8px;
+  border-radius: 8px;
+  color: var(--text-primary);
+  background: var(--border);
+  font-size: 0.7rem;
+  font-weight: 550;
+}
+
+@media (max-width: 770px) {
+  .protein-structure-info {
+    box-shadow: none;
+  }
+
+  .protein-structure-panel {
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+    border: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .protein-structure-description {
+    padding: 4px 16px;
+  }
+
+  .protein-structure-legend {
+    margin-top: 4px;
+    padding-top: 3px;
+  }
+
+  .protein-structure-facts {
+    margin-top: 4px;
+  }
+
+  .protein-structure-facts span {
+    padding: 0 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .protein-structure-description h2 {
+    font-size: 17px;
+  }
+
+  .protein-structure-description > p {
+    font-size: 12px;
+  }
+
+  .protein-structure-legend {
+    gap: 10px;
+  }
+
+  .protein-structure-legend span {
+    font-size: 11px;
+  }
+}

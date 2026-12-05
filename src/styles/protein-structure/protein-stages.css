@@ -1,29 +1,22 @@
 .protein-structure-stages {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-
   gap: 5px;
   padding: 8px;
-
   border-bottom: 1px solid var(--border);
 }
 
 .protein-stage-button {
   min-width: 0;
   padding: 8px 6px;
-
   border: 1px solid transparent;
   border-radius: 9px;
-
   background: transparent;
-
   color: var(--text-muted);
   font-family: inherit;
   font-size: 14px;
   font-weight: 500;
-
   cursor: pointer;
-
   transition:
     background 0.2s ease,
     color 0.2s ease,
@@ -42,7 +35,21 @@
   font-weight: 650;
 }
 
-.protein-stage-button:focus-visible {
-  outline: 2px solid var(--teal-primary);
-  outline-offset: 2px;
+@media (max-width: 770px) {
+  .protein-structure-stages {
+    gap: 3px;
+    padding: 0;
+  }
+
+  .protein-stage-button {
+    border-radius: 0;
+    border: none;
+    border-left: 1px solid transparent;
+    border-right: 1px solid transparent;
+  }
+}
+@media (max-width: 480px) {
+  .protein-stage-button {
+    font-size: 11px;
+  }
 }
