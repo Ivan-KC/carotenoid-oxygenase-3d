@@ -1,0 +1,28 @@
+.menu-button {
+  width: 39px;
+  height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu-button:hover {
+  box-shadow: var(--button-shadow);
+}
+
+.menu-button span {
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--text-muted);
+}
+
+.menu-button:hover span {
+  background: var(--text-primary);
+}

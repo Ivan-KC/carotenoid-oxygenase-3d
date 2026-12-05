@@ -1,0 +1,65 @@
+.menu-panel {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  width: 225px;
+  padding: 8px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  z-index: 31;
+}
+
+.menu-panel h3 {
+  font-size: 14px;
+  margin-top: 12px;
+  color: var(--text-primary);
+}
+
+.menu-panel h3:first-child {
+  margin-top: 0px;
+}
+
+.menu-option {
+  display: block;
+  width: 100%;
+  padding: 9px 10px;
+  margin-top: 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13.33px;
+  text-decoration: none;
+  text-align: left;
+  line-height: normal;
+  color: var(--text-primary);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.menu-option:hover,
+.menu-option.active {
+  background: var(--bg-primary);
+  border-color: var(--border);
+}
+
+.menu-footer {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.menu-footer a {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.menu-footer a:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+}

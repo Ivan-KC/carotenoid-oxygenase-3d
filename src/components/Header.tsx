@@ -4,7 +4,9 @@ import { NavLink } from "react-router-dom";
 import type { Language } from "../i18n/types";
 import { getTranslations } from "../i18n";
 
-import "../styles/header.css";
+import "../styles/header/header.css";
+import "../styles/header/menu-button.css";
+import "../styles/header/menu.css";
 
 interface HeaderProps {
   language: Language;
@@ -84,6 +86,19 @@ function Header({ language, onLanguageChange }: HeaderProps) {
             >
               {t.english}
             </button>
+
+            <div className="menu-footer">
+              <span>
+                {"Ivan KC 2026 - "}
+                <a
+                  href="https://github.com/Ivan-KC/carotenoid-oxygenase-3d"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Github
+                </a>
+              </span>
+            </div>
           </div>
         )}
       </div>
