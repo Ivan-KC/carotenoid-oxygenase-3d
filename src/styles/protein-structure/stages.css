@@ -10,7 +10,7 @@
 
 .protein-stage-button {
   min-width: 0;
-  padding: 11px 6px;
+  padding: 8px 6px;
 
   border: 1px solid transparent;
   border-radius: 9px;
@@ -19,7 +19,7 @@
 
   color: var(--text-muted);
   font-family: inherit;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
 
   cursor: pointer;
@@ -37,12 +37,12 @@
 
 .protein-stage-button.active {
   color: var(--text-primary);
-  background: var(--surface);
+  background: var(--bg-primary-trans);
   border-color: var(--border);
   font-weight: 650;
 }
 
 .protein-stage-button:focus-visible {
-  outline: 2px solid var(--primary-green);
+  outline: 2px solid var(--teal-primary);
   outline-offset: 2px;
 }

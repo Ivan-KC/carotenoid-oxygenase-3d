@@ -3,7 +3,9 @@ import type { ViewerTranslations } from "../i18n/types";
 import AtomInfoPanel from "./AtomInfoPanel";
 import { getSelectedAtom, type SelectedAtom } from "../utils/atomSelection";
 import * as $3Dmol from "3dmol";
-import "../styles/viewer.css";
+import "../styles/molecular-viewer/molecular-container.css";
+import "../styles/molecular-viewer/viewer-message.css";
+import "../styles/molecular-viewer/atom-info.css";
 
 interface MolecularViewerProps {
   translations: ViewerTranslations;

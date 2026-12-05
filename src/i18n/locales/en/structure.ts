@@ -1,6 +1,6 @@
 const structure = {
   title: "Three-dimensional structure",
-  subtitle: "Apocarotenoid-cleaving oxygenase",
+  subtitle: "3D representation of the apocarotenoid-cleaving oxygenase protein",
   status: "Experimental structure",
   information: "Structure information",
   pdbCode: "PDB code",

@@ -1,5 +1,6 @@
 import type { ViewerTranslations } from "../i18n/types";
 import type { SelectedAtom } from "../utils/atomSelection";
+import "../styles/close-button.css";
 
 interface AtomInfoPanelProps {
   selectedAtom: SelectedAtom;
@@ -15,7 +16,7 @@ function AtomInfoPanel({
   return (
     <div className="atom-info">
       <button
-        className="close-info"
+        className="close-button"
         onClick={onClose}
         aria-label={t.closeInformation}
       >

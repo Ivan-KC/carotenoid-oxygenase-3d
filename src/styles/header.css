@@ -1,16 +1,13 @@
 .app-header {
   position: relative;
   z-index: 30;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 8px 16px;
-
   background: var(--bg-primary-trans);
   border-bottom: 1px solid var(--border);
   backdrop-filter: blur(8px);
-
   pointer-events: auto;
 }
 
@@ -71,14 +68,12 @@
   position: absolute;
   top: calc(100% + 4px);
   right: 0;
-  width: 220px;
+  width: 225px;
   padding: 16px;
-
   background: var(--bg-secondary);
   border: 1px solid var(--border);
   border-radius: 12px;
   box-shadow: var(--shadow);
-
   z-index: 31;
 }
 
@@ -117,13 +112,13 @@
   border-color: var(--border);
 }
 
-@media (max-width: 600px) {
+@media (max-width: 660px) {
   .app-header {
-    padding: 10px 12px;
+    padding: 4px 8px;
   }
 
   .header-title {
-    gap: 4px;
+    gap: 0;
     flex-direction: column;
     align-items: flex-start;
   }
@@ -134,5 +129,6 @@
 
   .header-title p {
     font-size: 11px;
+    margin-top: 0;
   }
 }

@@ -13,6 +13,8 @@ import Footer from "../components/Footer";
 import type { Language } from "../i18n/types";
 import { getTranslations } from "../i18n";
 
+import "../styles/carotene-simulation/simulation-controls.css";
+
 interface CaroteneSimulationPageProps {
   language: Language;
 }

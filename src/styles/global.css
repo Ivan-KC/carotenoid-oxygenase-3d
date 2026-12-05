@@ -1,4 +1,5 @@
 @import "theme.css";
+@import "common-button.css";
 
 * {
   box-sizing: border-box;
@@ -57,4 +58,13 @@ body {
 .app-content select,
 .app-content [role="button"] {
   pointer-events: auto;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--teal-primary);
+  outline-offset: 1px;
 }

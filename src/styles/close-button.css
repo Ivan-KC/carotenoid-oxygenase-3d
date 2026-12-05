@@ -1,0 +1,19 @@
+.close-button {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  width: 1.7rem;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: var(--text-muted);
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.close-button:not(:disabled):hover {
+  color: var(--text-primary);
+  text-shadow: var(--button-shadow);
+}

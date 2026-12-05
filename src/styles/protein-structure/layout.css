@@ -1,68 +1,28 @@
 .protein-structure-page {
   position: relative;
   width: 100%;
-  min-height: 100vh;
+  min-height: 100vh-;
 }
 
 .protein-structure-content {
   position: relative;
   z-index: 2;
-
   display: flex;
   flex-direction: column;
-
   width: 100%;
-  min-height: 100vh;
-
   pointer-events: none;
-}
-
-.protein-structure-heading {
-  position: relative;
-  z-index: 2;
-
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 20px;
-  padding: 8px 16px;
-  overflow: hidden;
-
-  background: var(--bg-secondary-trans);
-  border-bottom: 1px solid var(--border);
-  box-shadow: var(--shadow);
-  backdrop-filter: blur(4px);
-
-  pointer-events: auto;
-}
-
-.protein-structure-heading h2 {
-  color: var(--text-primary);
-  font-size: 18px;
-  font-weight: 600;
-  margin: 0;
-}
-
-.protein-structure-heading p {
-  color: var(--text-muted);
-  font-size: 14px;
-  margin: 0;
 }
 
 .protein-structure-panel {
   width: min(470px, 100%);
   margin-top: 24px;
   margin-left: 16px;
-
   overflow: hidden;
-
   background: var(--bg-secondary-trans);
   border: 1px solid var(--border);
   border-radius: 16px;
-
   box-shadow: var(--shadow);
-  backdrop-filter: blur(10px);
-
+  backdrop-filter: blur(4px);
   pointer-events: auto;
 }
 

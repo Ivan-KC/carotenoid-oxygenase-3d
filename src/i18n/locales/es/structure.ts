@@ -1,6 +1,6 @@
 const structure = {
   title: "Estructura tridimensional",
-  subtitle: "Oxigenasa de escisión de apocarotenoides",
+  subtitle: "Representación 3D de la proteína oxigenasa de escisión de apocarotenoides",
   status: "Estructura experimental",
   information: "Información de la estructura",
   pdbCode: "Código PDB",

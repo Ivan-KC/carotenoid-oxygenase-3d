@@ -5,8 +5,7 @@ import { getSelectedAtom, type SelectedAtom, type MoleculeType } from "../../uti
 import type { ReactionStage } from "./ReactionAnimation";
 import * as $3Dmol from "3dmol";
 
-import "../../styles/viewer.css";
-import "../../styles/carotene-simulation.css";
+import "../../styles/carotene-simulation/carotene-viewer.css";
 
 interface CaroteneViewerProps {
   progress: number;

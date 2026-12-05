@@ -1,40 +1,50 @@
-@media (max-width: 768px) {
-  .protein-structure-content {
-    padding: 20px 16px 16px;
-  }
-
-  .protein-structure-heading {
-    max-width: 100%;
-    padding: 15px 17px;
-  }
-
-  .protein-structure-heading h1 {
-    font-size: 21px;
-  }
-
-  .protein-structure-panel {
-    width: 100%;
-    margin-top: 18px;
-    margin-left: 0;
-  }
-
-  .protein-structure-description {
-    padding: 17px;
+@media (max-width: 1024px) {
+  .protein-sequence-panel {
+    margin-top: 21rem;
   }
 }
 
-@media (max-width: 480px) {
-  .protein-structure-content {
-    padding: 14px 12px;
+@media (max-width: 770px) {
+  .protein-structure-panel {
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+    border: 0;
+    border-bottom: 1px solid var(--border);
   }
 
   .protein-structure-stages {
     gap: 3px;
-    padding: 6px;
+    padding: 0;
   }
 
   .protein-stage-button {
-    padding: 10px 3px;
+    border-radius: 0;
+    border: none;
+    border-left: 1px solid transparent;
+    border-right: 1px solid transparent;
+  }
+
+  .protein-structure-description {
+    padding: 4px 16px;
+  }
+
+  .protein-structure-legend {
+    margin-top: 4px;
+    padding-top: 3px;
+  }
+
+  .protein-structure-facts {
+    margin-top: 4px;
+  }
+
+  .protein-structure-facts span {
+    padding: 0 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .protein-stage-button {
     font-size: 11px;
   }
 
@@ -55,32 +65,73 @@
   }
 }
 
+@media (max-width: 770px) {
+  .protein-structure-info {
+    box-shadow: none;
+  }
 
-@media (max-width: 768px) {
   .protein-sequence-panel {
-    top: 355px;
     right: 16px;
     left: 16px;
-    transform: none;
+    padding: 8px;
+    margin-top: 17rem;
+  }
+}
 
-    width: auto;
-    max-height: 42vh;
-    padding: 16px;
+@media (max-width: 555px) {
+  .protein-sequence-panel {
+    width: min(520px, calc(100% - 16px));
+    padding: 4px;
+  }
+
+  .protein-sequence {
+    gap: 4px;
+  }
+
+  .protein-sequence-row {
+    gap: 5px;
   }
 }
 
 @media (max-width: 480px) {
-  .protein-sequence-panel {
-    right: 12px;
-    bottom: 16px;
-    left: 12px;
-
-    max-height: 38vh;
-    padding: 13px;
-  }
-
   .protein-sequence-row code {
-    font-size: 10px;
     letter-spacing: 1px;
+    padding: 4px;
+  }
+}
+
+@media (max-width:420px) {
+  .protein-sequence-row code {
+    font-size: 0.65rem;
+  }
+}
+
+@media (max-width:400px) {
+  .protein-sequence-row code {
+    font-size: 0.6rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .protein-sequence-row code {
+    font-size: 0.55rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .protein-sequence-panel {
+    margin-top: 18rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .protein-sequence-row code {
+    font-size: 0.5rem;
+  }
+}
+
+@media (max-width: 330px) {
+  .protein-sequence-row code {
+    font-size: 0.45rem;
   }
 }

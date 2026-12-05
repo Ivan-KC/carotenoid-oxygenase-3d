@@ -16,14 +16,14 @@
 
 .carotene-slider-heading label {
   color: var(--text-primary);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 600;
 }
 
 .carotene-slider-heading strong {
   min-width: 3.5rem;
   color: var(--teal-primary);
-  font-size: 1.05rem;
+  font-size: 1rem;
   font-weight: 700;
   text-align: right;
   font-variant-numeric: tabular-nums;
@@ -116,19 +116,15 @@
   justify-content: space-between;
   gap: 1rem;
   color: var(--text-muted);
-  font-size: 0.82rem;
+  font-size: 0.7rem;
 }
 
 @media (max-width: 600px) {
-  .carotene-slider {
-    padding: 1rem;
-  }
-
   .carotene-slider-heading label {
-    font-size: 0.9rem;
+    font-size: 0.8rem;
   }
 
   .carotene-slider-labels {
-    font-size: 0.75rem;
+    font-size: 0.6rem;
   }
 }

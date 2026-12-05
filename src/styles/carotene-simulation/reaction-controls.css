@@ -1,0 +1,23 @@
+.reaction-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.reaction-controls p {
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 0.65rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.reaction-controls-completed {
+  gap: 5px;
+}
+
+.reaction-controls-completed p {
+  color: var(--text-primary);
+  font-weight: 500;
+}

@@ -1,4 +1,4 @@
-import "../../styles/simulation/reaction-controls.css";
+import "../../styles/carotene-simulation/reaction-controls.css";
 
 interface ReactionControlsProps {
   unlocked: boolean;
@@ -33,7 +33,7 @@ function ReactionControls({
 
         <button
           type="button"
-          className="reaction-reset-button"
+          className="common-button"
           onClick={onReset}
         >
           {t.resetSimulation}
@@ -46,6 +46,7 @@ function ReactionControls({
     <div className="reaction-controls">
       <button
         type="button"
+        className="common-button"
         onClick={onStart}
         disabled={!unlocked || running}
       >

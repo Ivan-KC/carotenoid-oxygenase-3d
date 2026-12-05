@@ -12,8 +12,10 @@ import {
   type SelectedAtom,
 } from "../utils/atomSelection";
 
-import "../styles/viewer.css";
-import "../styles/protein-structure.css";
+import "../styles/protein-structure/information.css";
+import "../styles/protein-structure/layout.css";
+import "../styles/protein-structure/responsive.css";
+import "../styles/protein-structure/stages.css";
 
 export type ProteinStructureStage =
   | "primary"

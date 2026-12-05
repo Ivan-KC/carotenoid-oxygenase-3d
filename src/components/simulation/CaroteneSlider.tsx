@@ -1,4 +1,4 @@
-import "../../styles/simulation/carotene-slider.css";
+import "../../styles/carotene-simulation/carotene-slider.css";
 
 interface CaroteneSliderProps {
   value: number;
