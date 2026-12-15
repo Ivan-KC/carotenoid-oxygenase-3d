@@ -100,31 +100,6 @@ npm run build
 npm run preview
 ```
 
-## Project Structure
-
-carotenoid-oxygenase-3d/
-├── public/
-│   └── models/
-│       ├── 2BIW.pdb
-│       ├── 2BIW_clean.pdb
-│       ├── beta-carotene.sdf
-│       ├── retinal-left.sdf
-│       └── retinal-right.sdf
-├── src/
-│   ├── components/
-│   ├── i18n/
-│   ├── pages/
-│   ├── styles/
-│   ├── utils/
-│   ├── App.css
-│   ├── App.tsx
-│   ├── index.css
-│   └── main.tsx
-├── index.html
-├── package.json
-├── README.md
-└── vite.config.ts
-
 ## Offline Support
 
 This application is designed as an offline-first Progressive Web App.
@@ -136,3 +111,13 @@ Once the application has been installed and its resources cached, it can be acce
 ## Deployment
 
 The project can be built and deployed as a static website. GitHub Actions is used to automate the deployment workflow.
+
+## Acknowledgments
+
+- [Protein Data Bank (PDB)](https://www.rcsb.org/structure/2BIW) – Molecular structure of 2BIW.
+
+- [3Dmol.js](https://3dmol.org/) – Molecular visualization library.
+
+- [React](https://react.dev/) – User interface library.
+
+- [Vite](https://vite.dev/) – Frontend build tool.
