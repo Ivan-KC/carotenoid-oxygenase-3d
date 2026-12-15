@@ -9,7 +9,7 @@ const viewer: ViewerTranslations = {
   ironDescription: "Iron ion in the active site.",
   ligandDescription: "Carotenoid-derived ligand.",
   waterDescription: "Water molecule.",
-  aminoAcidDescription: "Amino acid belonging to a protein chain.",
+  aminoAcidDescription: "amino acid belonging to a protein chain.",
   chainDescription: "Residue belonging to a protein chain.",
   closeInformation: "Close information",
   atom: "Atom",

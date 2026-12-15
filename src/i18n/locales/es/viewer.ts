@@ -9,7 +9,7 @@ const viewer: ViewerTranslations = {
   ironDescription: "Ion de hierro del centro activo.",
   ligandDescription: "Ligando derivado de carotenoide.",
   waterDescription: "Molécula de agua.",
-  aminoAcidDescription: "Aminoácido perteneciente a una cadena proteica.",
+  aminoAcidDescription: "aminoácido perteneciente a una cadena proteica.",
   chainDescription: "Residuo perteneciente a una cadena proteica.",
   closeInformation: "Cerrar información",
   atom: "Átomo",
