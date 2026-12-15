@@ -6,7 +6,7 @@ An interactive, installable Progressive Web App (PWA) for exploring the structur
 
 Carotenoid oxygenases are enzymes involved in the oxidative cleavage of carotenoids, producing biologically important molecules such as retinal, a precursor of vitamin A.
 
-This project focuses on **Carotenoid Oxygenase (PDB ID: 2BIW)**, an enzyme from the cyanobacterium Synechocystis sp. PCC 6803.
+This project focuses on **Carotenoid Oxygenase (PDB ID: 2BIW)**, an enzyme from the cyanobacterium *Synechocystis* sp. PCC 6803.
 
 The application provides an interactive environment to explore the enzyme's molecular structure, understand its different levels of protein organization, and visualize the cleavage of beta-carotene into two retinal molecules.
 
